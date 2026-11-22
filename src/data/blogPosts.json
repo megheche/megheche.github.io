@@ -276,6 +276,7 @@
   },
   {
     "id": "lebanese-university-graduation",
+    "hidden": true,
     "category": "Note",
     "date": "September 2010",
     "readingTime": "1 min read",
