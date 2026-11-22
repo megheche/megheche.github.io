@@ -1,4 +1,7 @@
-import posts from '../data/blogPosts.json';
+import allPosts from '../data/blogPosts.json';
+
+// Keep hidden posts in the source, but omit them from the blog and navigation.
+export const posts = allPosts.filter(post => !post.hidden);
 
 export function postCategory(post) {
   return post.category === 'Interview' || post.videos ? 'interview'

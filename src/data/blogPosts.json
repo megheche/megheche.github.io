@@ -235,6 +235,7 @@
   },
   {
     "id": "phd-defense",
+    "hidden": true,
     "category": "Note",
     "date": "May 2014",
     "readingTime": "1 min read",
@@ -254,6 +255,7 @@
   },
   {
     "id": "supelec-masters-graduation",
+    "hidden": true,
     "category": "Note",
     "date": "September 2010",
     "readingTime": "1 min read",

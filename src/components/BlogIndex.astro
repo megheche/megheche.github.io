@@ -1,8 +1,7 @@
 ---
-import posts from "../data/blogPosts.json";
 import PortfolioGrid from "./PortfolioGrid.astro";
 import PageHeader from "./PageHeader.astro";
-import { postCategory } from "../scripts/blog-posts.js";
+import { posts, postCategory } from "../scripts/blog-posts.js";
 const items = posts.map(post => ({
   title: post.title,
   image: post.imageSrc,
