@@ -1,5 +1,20 @@
 [
   {
+    "id": "lebanon-tech-talk",
+    "category": "Talk",
+    "date": "December 5, 2026",
+    "readingTime": "1 min read",
+    "title": "Think You’re Good at Ping-Pong? Meet ACE",
+    "excerpt": "My next tech talk brings ACE to the conversation at the Lebanese University, Faculty of Engineering 1, on December 5 at 12 PM.",
+    "imageSrc": "/articles/lebanese-university-tech-talk.jpg",
+    "imageAlt": "Poster announcing Mireille El Gheche’s tech talk, Think You’re Good at Ping-Pong? Meet ACE, at the Lebanese University, Faculty of Engineering 1, on December 5 at 12 PM.",
+    "content": [
+      "I’m looking forward to returning to the Lebanese University in Lebanon for my next tech talk: Think You’re Good at Ping-Pong? Meet ACE. Join me on December 5, 2026, at 12 PM at the Faculty of Engineering 1.",
+      "I’ll share the research behind ACE, our autonomous table tennis robot, and what it takes to bring perception, decision-making, and movement together at the speed of a rally.",
+      "As a Lebanese University graduate, it’s especially meaningful to return and share this work. I’m looking forward to the conversations and questions!"
+    ]
+  },
+  {
     "id": "robotics-documentary",
     "category": "Interview",
     "readingTime": "3 min watch",
