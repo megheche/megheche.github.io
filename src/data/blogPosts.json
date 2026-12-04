@@ -2,12 +2,26 @@
   {
     "id": "robotics-documentary",
     "category": "Interview",
-    "readingTime": "Coming soon",
+    "readingTime": "3 min watch",
     "title": "Brilliant Minds: Robotics in the Greater Zurich Area",
     "excerpt": "Featured in a 90-minute documentary showcasing the people and innovations shaping the future of robotics in Switzerland.",
     "imageSrc": "/articles/robotics-documentary-feature.png",
-    "imageAlt": "Mireille El Gheche speaking during her interview for Brilliant Minds: Robotics in the Greater Zurich Area, with the Greater Zurich Area logo in the upper left.",
-    "content": []
+    "imageAlt": "Mireille El Gheche featured in Brilliant Minds: Robotics in the Greater Zurich Area, with the Greater Zurich Area logo in the upper left.",
+    "content": [],
+    "videos": [
+      {
+        "id": "mEqH7w1LVeI",
+        "label": "My 3-minute excerpt",
+        "orientation": "landscape",
+        "href": "https://youtu.be/mEqH7w1LVeI?is=cCCPlF4mF_P4cgHL"
+      },
+      {
+        "id": "AcBCUuJJ3ns",
+        "label": "Full documentary · 90 min",
+        "orientation": "landscape",
+        "href": "https://www.youtube.com/watch?v=AcBCUuJJ3ns"
+      }
+    ]
   },
   {
     "id": "why-zurich-is-built-for-robotics",
