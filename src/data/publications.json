@@ -133,8 +133,25 @@
     "group": "Conference Papers",
     "items": [
       {
+        "id": "C18",
+        "title": "Distributed Graph Learning with Smooth Data Priors",
+        "authors": "I. C. M. Nobre, M. El Gheche, P. Frossard",
+        "venue": "ICASSP, Pages 5852-5856, Singapore, May 2022.",
+        "year": 2022,
+        "links": [
+          {
+            "label": "DOI",
+            "href": "https://doi.org/10.1109/ICASSP43922.2022.9746545"
+          },
+          {
+            "label": "arXiv",
+            "href": "https://arxiv.org/abs/2112.05887"
+          }
+        ]
+      },
+      {
         "id": "C17",
-        "title": "fGOT: filter Graph distances using Optimal Transport",
+        "title": "fGOT: Graph Distances Based on Filters and Optimal Transport",
         "authors": "H. Petric Maretic, M. El Gheche, G. Chierchia, P. Frossard",
         "venue": "AAAI, Virtual Event, 22 Feb. - 1 Mar. 2022.",
         "year": 2022,
@@ -235,8 +252,8 @@
         "id": "C10",
         "title": "Graph Heat Mixture Model Learning",
         "authors": "H. Petric Maretic, M. El Gheche, P. Frossard",
-        "venue": "Asilomar, Pacific Grove, CA, USA, 3-6 Nov. 2019.",
-        "year": 2019,
+        "venue": "Asilomar, Pages 1003-1007, Pacific Grove, CA, USA, 2018.",
+        "year": 2018,
         "links": [
           {
             "label": "arXiv",
@@ -392,6 +409,24 @@
         "authors": "M. El Gheche, J.-F. Aujol, Y. Berthoumieu, C.-A. Deledalle, R. Fablet",
         "venue": "IVMSP Workshop, Bordeaux, France, 11-12 Jul. 2016.",
         "year": 2016
+      }
+    ]
+  },
+  {
+    "group": "Patents",
+    "items": [
+      {
+        "id": "P1",
+        "title": "Apparatuses and methods for classifying and/or controlling motion of an actuator",
+        "authors": "T. Van De Wiel, S. S. Mirrazavi Salehian, M. El Gheche",
+        "venue": "U.S. Patent 12,728,535, Sony Group Corporation, granted Sep. 2026.",
+        "year": 2026,
+        "links": [
+          {
+            "label": "Patent",
+            "href": "https://patents.justia.com/patent/12728535"
+          }
+        ]
       }
     ]
   },
