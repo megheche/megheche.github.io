@@ -1,5 +1,21 @@
 [
   {
+    "id": "wids-zurich-upcoming",
+    "category": "Talk",
+    "date": "May 21, 2027",
+    "readingTime": "1 min read",
+    "title": "Speaking at Women in Data Science Zürich",
+    "excerpt": "I’ll be joining WiDS Zürich as a speaker on May 21, 2027. Looking forward to connecting with the Women in Data Science community!",
+    "imageSrc": "/articles/wids-zurich-logo.png",
+    "imageAlt": "Women in Data Science Zürich logo, with overlapping profiles in blue, green, and yellow.",
+    "eventHref": "https://www.wids.ch/events",
+    "content": [
+      "I’m excited to share that I’ll be joining Women in Data Science (WiDS) Zürich as a speaker on May 21, 2027.",
+      "I’m looking forward to connecting with the data science and AI community, exchanging ideas, and sharing perspectives from my work in research and robotics.",
+      "More details about my talk will follow. Keep an eye on the WiDS events page for programme updates!"
+    ]
+  },
+  {
     "id": "everywoman-tech-forum-2027",
     "category": "Talk",
     "date": "May 6, 2027",
